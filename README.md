@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Piyush Prajapati 👋</h1>
 
 <p align="center">
-  <em>Student | PHP & Python Developer | Django & AI/ML Learner 🚀</em>
+  <em>Student | PHP & Python Developer | AI/ML Learner 🚀</em>
 </p>
 
 <p align="center">
