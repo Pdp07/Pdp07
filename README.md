@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7A93E&center=true&vCenter=true&width=435&lines=PHP+Developer;Python+Developer;Learning+Django+%26+AI%2FML;Always+Learning+New+Things!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7A93E&center=true&vCenter=true&width=435&lines=Python+Django+Developer;PHP+Developer;Learning+AI%2FML;Always+Learning+New+Things!" alt="Typing SVG" />
 </p>
 
 ---
