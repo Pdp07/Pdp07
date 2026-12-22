@@ -15,7 +15,7 @@
 - 🎓 I am a student who loves to learn new things every day
 - 💼 I have good experience in **PHP** development
 - 🐍 I have learned **Python** and working with its frameworks
-- 🌐 I know **Flask** and currently learning **Django**
+- 🌐 I know **Flask** and **Django**
 - 🤖 Currently learning **Python libraries for AI & ML**
 - 🌱 I enjoy exploring new technologies and building projects
 - 💡 My goal is to become a skilled **AI/ML Developer**
